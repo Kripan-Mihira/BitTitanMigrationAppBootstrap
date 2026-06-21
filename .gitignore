@@ -1,0 +1,38 @@
+# Sensitive run output
+/output/
+/logs/
+/secrets/
+*.log
+*.csv
+*-ConfigurationSummary-*.json
+
+# Credentials, tokens, certificates, and local settings
+*.pfx
+*.p12
+*.pem
+*.key
+*.cer
+*.crt
+*.token
+*.secret
+.env
+.env.*
+local.settings.json
+appsettings.local.json
+
+# PowerShell and Pester working files
+*.clixml
+*.psd1.local
+TestResults.xml
+coverage.xml
+
+# IDE and operating-system files
+.vscode/
+.idea/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+[Dd]esktop.ini
+Thumbs.db
+.DS_Store
